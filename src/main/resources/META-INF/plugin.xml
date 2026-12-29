@@ -8,9 +8,11 @@
         <ul>
             <li>⚡ Inspired by Anthony Fu’s Vitesse palette</li>
             <li>🎯 Clean UI with precise accent colors</li>
-            <li>✅ Fully compatible with IntelliJ IDEA 2025.1+</li>
+            <li>✅ Fully compatible with IntelliJ IDEA 2025.3+</li>
         </ul>
     ]]></description>
+
+    <idea-version since-build="253"/>
 
     <depends>com.intellij.modules.platform</depends>
 
