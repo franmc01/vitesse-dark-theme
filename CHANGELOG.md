@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.1.3
+
+- The interface colors now apply on IDEs 2025.3 and 2026.1, not only the editor.
+- Slightly taller rows in the project tree and lists.
+
 ## 0.1.2
 
 - Git blame annotations are easier to read.
