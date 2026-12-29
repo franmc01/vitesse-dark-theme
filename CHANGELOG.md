@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.1.2
+
+- Git blame annotations are easier to read.
+- Generic type parameters use the type color in TypeScript, Objective-C and C#.
+- The memory indicator matches the theme palette.
+
 ## 0.1.1
 
 - New plugin icon.

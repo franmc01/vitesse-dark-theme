@@ -1,27 +1,32 @@
 <idea-plugin>
     <id>com.github.franmc01.vitessedarktheme</id>
     <name>Vitesse Dark Theme</name>
-    <version>0.1.1</version>
+    <version>0.1.2</version>
     <vendor url="https://github.com/franmc01">franmc01</vendor>
     <idea-version since-build="253"/>
     <depends>com.intellij.modules.platform</depends>
 
     <description><![CDATA[
-        <p>A calm, low-noise dark theme for JetBrains IDEs.</p>
+        <p>The palette of <a href="https://github.com/antfu/vscode-theme-vitesse">Vitesse</a> by Anthony Fu, adapted to JetBrains IDEs: a quiet dark editor with green keywords, warm strings and muted punctuation.</p>
+        <h3>What is themed</h3>
         <ul>
-            <li>Green keywords, muted punctuation, warm strings</li>
-            <li>Interface and editor share one palette</li>
-            <li>Terminal, diff, search and version control colors included</li>
+            <li>The whole Islands interface, not only the editor</li>
+            <li>Syntax colors for Java, Kotlin, JavaScript, TypeScript, Python, Go, PHP, Ruby, CSS, Markdown and more</li>
+            <li>Terminal, console, diff, search results and version control</li>
         </ul>
-        <p>Based on <a href="https://github.com/antfu/vscode-theme-vitesse">Vitesse</a> by Anthony Fu.</p>
-        <p>Also try <a href="https://plugins.jetbrains.com/plugin/18943">Moonlight Dark Theme</a>.</p>
-        <p><a href="https://github.com/franmc01/vitesse-dark-theme">Source code and issues</a></p>
+        <h3>Requirements</h3>
+        <p>Any JetBrains IDE, version 2025.3 or newer.</p>
+        <h3>Feedback</h3>
+        <p>Report a wrong color or a missing language on <a href="https://github.com/franmc01/vitesse-dark-theme/issues">GitHub</a>. A screenshot and the IDE version help a lot.</p>
+        <p>Also by the same author: <a href="https://plugins.jetbrains.com/plugin/18943">Moonlight Dark Theme</a>.</p>
     ]]></description>
 
     <change-notes><![CDATA[
-        <h3>0.1.1</h3>
+        <h3>0.1.2</h3>
         <ul>
-            <li>New plugin icon</li>
+            <li>Git blame annotations are easier to read</li>
+            <li>Generic type parameters use the type color in TypeScript, Objective-C and C#</li>
+            <li>The memory indicator matches the theme palette</li>
         </ul>
     ]]></change-notes>
 

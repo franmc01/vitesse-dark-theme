@@ -15,7 +15,7 @@ A calm, low-noise dark theme for JetBrains IDEs. Based on [Vitesse](https://gith
 2. Click **Install**.
 3. Pick the theme in `Settings | Appearance & Behavior | Appearance`.
 
-Version 0.1.1 requires a 2025.3 or newer IDE. Older IDEs keep receiving the last compatible release from the Marketplace.
+Version 0.1.2 requires a 2025.3 or newer IDE. Older IDEs keep receiving the last compatible release from the Marketplace.
 
 ## Development
 
