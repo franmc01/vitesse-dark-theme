@@ -47,6 +47,7 @@
   },
   "ui": {
     "Islands": 1,
+    "MemoryIndicator.usedBackground": "#4D937580",
     "Tree.rowHeight": 24
   }
 }
