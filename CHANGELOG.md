@@ -9,15 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0]
 
-### Changed
-
-- Islands UI support, requires IDE 2025.3 or newer
-- Better contrast for comments and line numbers
-- No upper IDE version limit
-
-### Fixed
-
-- Line and doc comments, console, diff and search results had no Vitesse colors
+- Rebuilt on the Islands UI with the Vitesse palette across the IDE
+- Editor color scheme rewritten from the original Vitesse palette
+- Added colors for console, diff, search results, brackets and warnings
+- Requires IDE 2025.3 or newer, with no upper version limit
 
 ---
 

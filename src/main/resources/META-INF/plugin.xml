@@ -1,20 +1,32 @@
 <idea-plugin>
     <id>com.github.franmc01.vitessedarktheme</id>
     <name>Vitesse Dark Theme</name>
-    <vendor>franmc01</vendor>
+    <version>0.1.0</version>
+    <vendor url="https://github.com/franmc01">franmc01</vendor>
+    <idea-version since-build="253"/>
+    <depends>com.intellij.modules.platform</depends>
 
     <description><![CDATA[
-        <strong>Vitesse Dark Theme</strong> is a sleek, minimalistic dark theme for JetBrains IDEs — crafted for clarity, contrast, and deep focus.
+        <p>A calm, low-noise dark theme for JetBrains IDEs.</p>
         <ul>
-            <li>⚡ Inspired by Anthony Fu’s Vitesse palette</li>
-            <li>🎯 Clean UI with precise accent colors</li>
-            <li>✅ Fully compatible with IntelliJ IDEA 2025.3+</li>
+            <li>Green keywords, muted punctuation, warm strings</li>
+            <li>Interface and editor share one palette</li>
+            <li>Terminal, diff, search and version control colors included</li>
         </ul>
+        <p>Based on <a href="https://github.com/antfu/vscode-theme-vitesse">Vitesse</a> by Anthony Fu.</p>
+        <p>Also try <a href="https://plugins.jetbrains.com/plugin/18943">Moonlight Dark Theme</a>.</p>
+        <p><a href="https://github.com/franmc01/vitesse-dark-theme">Source code and issues</a></p>
     ]]></description>
 
-    <idea-version since-build="253"/>
-
-    <depends>com.intellij.modules.platform</depends>
+    <change-notes><![CDATA[
+        <h3>0.1.0</h3>
+        <ul>
+            <li>Rebuilt on the Islands UI with the Vitesse palette across the IDE</li>
+            <li>Editor color scheme rewritten from the original Vitesse palette</li>
+            <li>Added colors for console, diff, search results, brackets and warnings</li>
+            <li>Requires IDE 2025.3 or newer, with no upper version limit</li>
+        </ul>
+    ]]></change-notes>
 
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="com.github.franmc01.vitessedarktheme.dark" path="/themes/vitesse.dark.theme.json" />
