@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.1.0]
+
+- Rebuilt on the Islands UI with the Vitesse palette across the IDE
+- Editor color scheme rewritten from the original Vitesse palette
+- Added colors for console, diff, search results, brackets and warnings
+- Requires IDE 2025.3 or newer, with no upper version limit
+
+---
+
 ## [0.0.1] - 2025-08-02
 
 ### Added
