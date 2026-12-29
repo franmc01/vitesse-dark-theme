@@ -83,6 +83,9 @@
   },
   "ui": {
     "Islands": 1,
+    "ToolWindow.Header.background": "#222222",
+    "ToolWindow.Header.inactiveBackground": "#222222",
+    "EditorTabs.background": "#222222",
     "MemoryIndicator.usedBackground": "#4D937580",
     "Tree.rowHeight": 28,
     "List.rowHeight": 28
