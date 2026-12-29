@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.1.5
+
+- Stronger contrast for git changes, diff, blame, log, selection and guides.
+- Darker background, matching the original Vitesse Dark.
+
 ## 0.1.4
 
 - Tool window headers and the editor tab bar follow the theme colors.
