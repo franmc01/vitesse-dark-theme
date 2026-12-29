@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.1.4
+
+- Tool window headers and the editor tab bar follow the theme colors.
+
 ## 0.1.3
 
 - The interface colors now apply on IDEs 2025.3 and 2026.1, not only the editor.
