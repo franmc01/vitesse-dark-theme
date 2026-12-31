@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.1.6
+
+- Better contrast on review tags.
+
 ## 0.1.5
 
 - Stronger contrast for git changes, diff, blame, log, selection and guides.
